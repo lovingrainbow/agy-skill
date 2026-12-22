@@ -1,0 +1,4 @@
+.agy-runs/
+node_modules/
+.DS_Store
+*.log
